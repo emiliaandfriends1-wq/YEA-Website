@@ -1,0 +1,13 @@
+YEA-Website/
+├─ index.html          # Main homepage
+├─ css/
+│   └─ styles.css      # All the styles
+├─ images/
+│   ├─ logo.png
+│   ├─ banner.jpg
+│   ├─ japan.jpg
+│   ├─ korea.jpg
+│   ├─ china.jpg
+│   └─ taiwan.jpg
+└─ video/
+    └─ launch-video.mp4 
